@@ -23,3 +23,8 @@ The player competes against the computer in ten automatic rounds. The stronger c
 ## Tests
 
 Run the UI tests with Product > Test (Command-U). They verify the first-launch name entry, stored name, East/West placement, and full game flow using simulated locations.
+
+
+## Gameplay demo
+
+[Download the gameplay demonstration (CardBattle.mp4)](https://github.com/Saleemtr/CardBattle/releases/download/v1.0.0/CardBattle.mp4).
